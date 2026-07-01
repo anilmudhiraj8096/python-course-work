@@ -1,0 +1,170 @@
+ Operators in Python
+
+Operator means a symbol used to perform an operation on values.
+
+Example:
+
+a = 10
+b = 5
+print(a + b)
+
+Here, + is an operator.
+
+Output:
+
+15
+Types of Operators in Python
+1. Arithmetic Operators
+
+Used for mathematical calculations.
+
+Operator	Meaning	Example	Output
++	Addition	10 + 5	15
+-	Subtraction	10 - 5	5
+*	Multiplication	10 * 5	50
+/	Division	10 / 5	2.0
+//	Floor Division	10 // 3	3
+%	Modulus/Remainder	10 % 3	1
+**	Power	2 ** 3	8
+
+Example:
+
+a = 10
+b = 3
+
+print(a + b)   # 13
+print(a - b)   # 7
+print(a * b)   # 30
+print(a / b)   # 3.333
+print(a // b)  # 3
+print(a % b)   # 1
+print(a ** b)  # 1000
+2. Assignment Operators
+
+Used to assign values to variables.
+
+Operator	Example	Same as
+=	x = 10	Assign 10 to x
++=	x += 5	x = x + 5
+-=	x -= 5	x = x - 5
+*=	x *= 5	x = x * 5
+/=	x /= 5	x = x / 5
+%=	x %= 5	x = x % 5
+
+Example:
+
+x = 10
+x += 5
+print(x)
+
+Output:
+
+15
+3. Comparison Operators
+
+Used to compare two values. Output is always True or False.
+
+Operator	Meaning	Example	Output
+==	Equal to	10 == 10	True
+!=	Not equal to	10 != 5	True
+>	Greater than	10 > 5	True
+<	Less than	10 < 5	False
+>=	Greater than or equal	10 >= 10	True
+<=	Less than or equal	5 <= 10	True
+
+Example:
+
+age = 18
+print(age >= 18)
+
+Output:
+
+True
+4. Logical Operators
+
+Used to combine conditions.
+
+Operator	Meaning
+and	True only if both conditions are True
+or	True if at least one condition is True
+not	Reverses the result
+
+Example:
+
+age = 20
+marks = 80
+
+print(age > 18 and marks > 50)
+
+Output:
+
+True
+
+Because both conditions are true.
+
+5. Bitwise Operators
+
+Used to work with binary numbers.
+
+Operator	Meaning
+&	Bitwise AND
+`	`
+^	Bitwise XOR
+~	Bitwise NOT
+<<	Left shift
+>>	Right shift
+
+Example:
+
+print(5 & 3)
+
+Binary:
+
+5 = 101
+3 = 011
+---------
+    001 = 1
+
+Output:
+
+1
+6. Membership Operators
+
+Used to check whether a value is present or not.
+
+Operator	Meaning
+in	Present
+not in	Not present
+
+Example:
+
+name = "Anil"
+
+print("A" in name)
+print("z" in name)
+
+Output:
+
+True
+False
+7. Identity Operators
+
+Used to check whether two variables refer to the same object.
+
+Operator	Meaning
+is	Same object
+is not	Not same object
+
+Example:
+
+a = [1, 2, 3]
+b = a
+
+print(a is b)
+
+Output:
+
+True
+Simple Interview Answer
+
+Operators in Python are special symbols used to perform operations on variables and values. Python supports arithmetic, assignment, comparison, logical, bitwise, membership, and identity operators.

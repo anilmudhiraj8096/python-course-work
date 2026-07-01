@@ -1,0 +1,265 @@
+Type Conversion (Type Casting) in Python
+What is Type Conversion?
+
+Type Conversion means changing one data type into another data type.
+
+For example:
+
+Convert integer (int) → float
+Convert string (str) → integer (int)
+Convert float → integer
+Real-Life Example
+
+Suppose a user enters age in a form:
+
+age = "25"
+
+Here age is a string, not a number.
+
+To perform calculations, convert it into an integer:
+
+age = int(age)
+print(age + 5)
+
+Output:
+
+30
+Types of Type Conversion
+
+There are 2 types:
+
+Implicit Type Conversion
+Explicit Type Conversion (Type Casting)
+1. Implicit Type Conversion
+
+Python automatically converts one data type into another.
+
+Example
+a = 10      # int
+b = 2.5     # float
+
+c = a + b
+
+print(c)
+print(type(c))
+
+Output:
+
+12.5
+<class 'float'>
+Explanation
+10 + 2.5
+
+Python converts:
+
+10 → 10.0
+
+Then:
+
+10.0 + 2.5 = 12.5
+
+So Python automatically changes int to float.
+
+This is called Implicit Type Conversion.
+
+2. Explicit Type Conversion (Type Casting)
+
+When the programmer manually converts a datatype.
+
+Syntax
+datatype(variable)
+
+Example:
+
+int()
+float()
+str()
+bool()
+int() Function
+
+Converts value into Integer.
+
+Example 1
+x = "100"
+
+y = int(x)
+
+print(y)
+print(type(y))
+
+Output:
+
+100
+<class 'int'>
+Example 2
+x = 10.9
+
+print(int(x))
+
+Output:
+
+10
+Why?
+
+Decimal part is removed.
+
+10.9 → 10
+float() Function
+
+Converts value into Float.
+
+Example
+x = 25
+
+y = float(x)
+
+print(y)
+
+Output:
+
+25.0
+Example
+x = "12.5"
+
+print(float(x))
+
+Output:
+
+12.5
+str() Function
+
+Converts value into String.
+
+Example
+x = 100
+
+y = str(x)
+
+print(y)
+print(type(y))
+
+Output:
+
+100
+<class 'str'>
+Real-Time Example
+name = "Anil"
+age = 25
+
+print(name + " is " + str(age) + " years old")
+
+Output:
+
+Anil is 25 years old
+bool() Function
+
+Converts value into Boolean.
+
+Boolean values:
+
+True
+False
+Example
+print(bool(1))
+
+Output:
+
+True
+Example
+print(bool(0))
+
+Output:
+
+False
+Rules of bool()
+Value	Output
+0	False
+0.0	False
+""	False
+None	False
+[]	False
+{}	False
+Any non-zero value	True
+Any text	True
+Example
+print(bool("Python"))
+
+Output:
+
+True
+list() Function
+
+Converts sequence into List.
+
+Example
+x = "Python"
+
+print(list(x))
+
+Output:
+
+['P', 'y', 't', 'h', 'o', 'n']
+tuple() Function
+
+Converts sequence into Tuple.
+
+Example
+x = "Python"
+
+print(tuple(x))
+
+Output:
+
+('P', 'y', 't', 'h', 'o', 'n')
+set() Function
+
+Converts sequence into Set.
+
+Example
+x = "hello"
+
+print(set(x))
+
+Output:
+
+{'h', 'e', 'l', 'o'}
+
+Note: Set removes duplicate values.
+
+Common Errors
+Error 1
+x = "abc"
+
+int(x)
+
+Output:
+
+ValueError
+
+Because "abc" is not a number.
+
+Error 2
+x = "12.5"
+
+int(x)
+
+Output:
+
+ValueError
+
+Correct way:
+
+int(float(x))
+
+Output:
+
+12
+Type Conversion Summary Table
+Function	Converts To
+int()	Integer
+float()	Float
+str()	String
+bool()	Boolean
+list()	List
+tuple()	Tuple
+set()	Set

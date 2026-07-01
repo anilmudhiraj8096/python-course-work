@@ -1,0 +1,82 @@
+                         Day-2
+  
+Token :
+A token is the smallest individual unit in a python program that has meaning to the python interpreter
+ token are ;
+Identifier
+Operator
+Literal
+Key words
+Punctuator
+Statement :
+A statemente is an instruction that python can execute
+
+ex:
+   x=10 
+    assignment statement
+
+   print():
+    print statement
+
+     if :
+       conditional statement
+Comments :
+        
+there are two types of comments
+-inline comments or single line comments(#)
+-multiple line comments(''' ''')
+we use comments for the readability of the code, it helps in explanation.
+
+VARIABLE RULES :
+
+variables are known as containers, which stores a value
+there are some rules for the variables they are :
+ - it should not start with a number 
+ - it allows upper and lower cases
+ - no special characters 
+ - only start with alphabets and underscores , it doesn't start with numbers
+ 
+Assign single & multiple value :
+
+   a=b=c=10
+    a=10
+    b=10
+    c=10
+
+   multivalue;
+a,b,c=10,20,30
+a=10
+b20
+c=30
+swapping:
+a=18
+b=20
+a=b
+b=a   swapping done
+     Data types:
+    numerical values:
+                    int
+                    float
+                    complex
+All Number are in int value expect decimal value
+float are decimal value
+complex real and imaginary value
+          sequential date :
+                 string -immutable
+                  list -mutable & duplicate value
+                  tuple-immutable order duplicate allow
+          Mapping:
+ Set- mutable unorder no duplicate allow
+dict-key:value it mutable
+
+Bool-immutable two value True or False 
+none
+
+                  
+
+
+
+
+
+
+

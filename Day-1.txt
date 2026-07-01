@@ -1,0 +1,83 @@
+                                                        Day-1
+Introduction to Python Features
+
+Python is a high-level, interpreted, and easy-to-learn programming language created by Guido van Rossum in 1991. It is widely used in web development, data science, artificial intelligence, automation, and software development.
+
+Main Features of Python
+1. Easy to Learn and Read
+Python uses simple English-like syntax.
+Easy for beginners to understand.
+
+Example:
+
+print("Hello World")
+2. Interpreted Language
+Python code is executed line by line.
+No need to compile the program before running.
+
+Example:
+
+a = 10
+b = 20
+print(a + b)
+3. Object-Oriented Language
+Python supports classes and objects.
+Helps organize large programs.
+
+Example:
+
+class Student:
+    pass
+4. Platform Independent
+Python programs can run on Windows, Linux, and Mac without changing the code.
+5. Free and Open Source
+Python is free to download and use.
+Anyone can modify and improve it.
+6. Large Standard Library
+Python provides many built-in modules for different tasks.
+
+Example:
+
+import math
+print(math.sqrt(25))
+
+Output:
+
+5.0
+7. Dynamically Typed
+No need to declare data types explicitly.
+
+Example:
+
+x = 10      # Integer
+x = "Anil"  # String
+8. Supports Multiple Programming Paradigms
+
+Python supports:
+
+Procedural Programming
+Object-Oriented Programming (OOP)
+Functional Programming
+9. Extensive Community Support
+Millions of developers use Python.
+Easy to find tutorials, libraries, and solutions online.
+10. Used in Modern Technologies
+
+Python is used in:
+
+Artificial Intelligence (AI)
+Machine Learning (ML)
+Data Science
+Web Development
+Automation
+Cyber Security
+
+Popular companies using Python:
+
+Google
+Netflix
+Instagram
+Spotify
+Interview Definition
+
+"Python is a high-level, interpreted, object-oriented, platform-independent, and open-source programming language that is easy to learn and widely used for web development, data science, artificial intelligence, and automation."
